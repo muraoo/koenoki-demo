@@ -1,0 +1,45 @@
+body{margin:0}
+a{color:#1d5a45}a:hover{color:#d63a22}
+button{font-family:inherit}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:4px solid #d63a22;outline-offset:3px}
+summary::-webkit-details-marker{display:none}
+.lf{transition:transform .2s}.lf:hover{transform:scale(1.12)}
+@media(max-width:820px){.nv{display:none!important}}
+@media(prefers-reduced-motion:reduce){.lf{transition:none}}
+
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+.cuptree{position:relative;width:100%;max-width:580px;aspect-ratio:825/866}.cuptree.small{max-width:360px}
+.cuptree .tree{position:absolute;left:0;top:0}.cuptree .trunk{clip-path:inset(0 0 17.5% 0)}
+.cup{position:absolute;left:24.4%;top:69.5%;width:61.4%;display:block;pointer-events:none}
+.tree{position:relative;width:100%;aspect-ratio:825/793}
+.trunk{position:absolute;display:block;pointer-events:none}
+.leaf{position:absolute;display:block;padding:0;border:0;background:none;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.leaf img{display:block;width:100%;transform-origin:50% 85%;animation:sway 5s ease-in-out infinite alternate;transition:scale .3s,filter .3s}
+.leaf.vo{z-index:2}.leaf.vo::after{content:"";position:absolute;inset:-8%}
+.leaf.vo:hover img{scale:1.12}
+.leaf[aria-pressed=true]{z-index:3}.leaf[aria-pressed=true] img{scale:1.22;filter:drop-shadow(0 0 5px #fff3c4) drop-shadow(0 0 10px #f4c33d)}
+.mark{position:absolute;z-index:4;transform:translate(-50%,-50%);pointer-events:none;width:9%}.mark img{display:block;width:100%}.mark.bud{width:3.6%}
+.pop{animation:pop .5s cubic-bezier(.3,1.6,.5,1)}
+@keyframes pop{0%{scale:.2}}@keyframes sway{0%{rotate:-3.5deg}to{rotate:3.5deg}}
+.kiosk{container-type:inline-size;border:10px solid #111a17;border-radius:30px;overflow:hidden;box-shadow:0 18px 40px #0005}
+.kin{--u:calc(100cqw/1080);position:relative;aspect-ratio:1080/1760;background:#f2eee4;color:#1f2d27;overflow:hidden}
+.kin p{margin:0}
+.kh{position:absolute;inset:0 0 auto;height:calc(176*var(--u));background:#263b34;color:#fff;z-index:5}
+.kh p{position:absolute;left:calc(48*var(--u));top:calc(22*var(--u));font-size:calc(52*var(--u));font-weight:900;letter-spacing:.05em;line-height:1.4;z-index:1}
+.kh p img{width:calc(38*var(--u))}
+.kst{position:absolute;left:calc(48*var(--u));top:calc(104*var(--u));display:flex;gap:calc(20*var(--u));font-size:calc(30*var(--u));line-height:1.4;font-weight:700}
+.kst span{border:1px solid #fff8;border-radius:99px;padding:0 calc(26*var(--u))}
+.kw{position:absolute;right:0;top:0;height:100%}
+.khl{position:absolute;width:100%;top:calc(200*var(--u));text-align:center;font-size:calc(50*var(--u));font-weight:900;line-height:1.4}
+.kl{position:absolute;left:0;top:calc(660*var(--u));width:100%}
+.kg{position:absolute;left:-12%;width:124%;top:calc(935*var(--u));bottom:0;background:linear-gradient(#f1e9dc,#ebe1d1);border-radius:50% 50% 0 0/6% 6% 0 0}
+.kt{position:absolute;left:calc(170*var(--u));top:calc(276*var(--u));width:calc(740*var(--u))}
+.kp{position:absolute;left:calc(40*var(--u));right:calc(40*var(--u));top:calc(985*var(--u));height:calc(735*var(--u));box-sizing:border-box;padding:calc(36*var(--u)) calc(44*var(--u)) calc(40*var(--u));background:#fffdf8;border-radius:calc(64*var(--u));box-shadow:0 6px 18px #6e501e24;display:flex;flex-direction:column;gap:calc(28*var(--u));z-index:4}
+.kf{font-weight:700;font-size:calc(36*var(--u));line-height:1.4}
+.kq{flex:1;display:flex;align-items:center;justify-content:center;text-align:center;background:#fbf7ef;border-radius:calc(40*var(--u));box-shadow:0 2px 9px #644b231a;font-size:calc(52*var(--u));font-weight:900;line-height:1.35;padding:0 calc(40*var(--u));word-break:auto-phrase}
+.kgr{display:flex;align-items:center;justify-content:space-between;padding-right:calc(30*var(--u))}
+.kgr p{background:#f5e6c8;border-radius:99px;padding:calc(18*var(--u)) calc(38*var(--u));text-align:center;font-weight:700;font-size:calc(31*var(--u));line-height:1.4}
+.kgr i{width:calc(16*var(--u));height:calc(16*var(--u));border:solid #c98a3a;border-width:calc(5*var(--u)) calc(5*var(--u)) 0 0;rotate:45deg}
+.kb{border:0;border-radius:99px;background:#d96e3d;color:#fff;font-weight:900;font-size:calc(60*var(--u));height:calc(142*var(--u));flex:none;cursor:pointer}
+.kb[aria-pressed=true]{background:#b9522a}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.leaf img,.pop{animation:none}}
