@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>かだいクエスト｜会議に来ない人の声を、集めに行こう。</title>
+<meta name="description" content="ドット絵のまちを歩いて声を集める、かだいコーヒーと声の木の紹介ページ。">
+<link rel="icon" href="../assets/leaf-green.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap"><link rel="stylesheet" href="style.css"></head>
+<body>
+<canvas id="c" aria-label="ドット絵のまち。押した場所へ歩き、住民に話しかけられます"></canvas>
+<div id="hud" hidden><p id="quest"><span>声をあつめよう</span><b id="pips"></b></p><div><button type="button" id="snd" aria-pressed="false">音 なし</button><button type="button" id="mb">メニュー</button></div></div>
+<div id="title"><h1><small>かだいコーヒーと声の木の</small>かだいクエスト</h1><p>会議に来ない人の声を、集めに行こう。</p><div class="bs"><button type="button" id="go">▶ はじめる</button><button type="button" id="rd">あそばずに読む</button></div><p class="hw">行きたい場所を押すと歩きます（矢印キーでも動けます）</p></div>
+<div id="dlg" class="win" hidden role="dialog" aria-live="polite"><p id="nm"></p><p id="tx"></p><div id="op"></div></div>
+<div id="menu" class="win" hidden role="dialog" aria-label="メニュー"><div id="tabs"></div><div id="pg" tabindex="-1"></div><button type="button" id="mx">とじる</button></div>
+<script src="script.js"></script></body></html>
